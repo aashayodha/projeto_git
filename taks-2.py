@@ -1,0 +1,1 @@
+print("Jesus é o Senhor!")
