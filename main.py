@@ -1,3 +1,7 @@
 print("Hello, World!")
 print("Primeira modificação no arquivo main.py")
 print("Segunda modificação no arquivo main.py")
+print("Terceira modificação no arquivo main.py")
+print("Quarta modificação no arquivo main.py")
+print("Quinta modificação no arquivo main.py")  
+print("Sexta modificação no arquivo main.py")
